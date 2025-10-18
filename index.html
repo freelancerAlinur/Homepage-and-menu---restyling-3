@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Solutions Company</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f59e0b',
+                        secondary: '#1f2937'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        'DEFAULT': '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="font-['Pacifico'] text-2xl text-secondary">logo</div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Products</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Solutions</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </nav>
+                <button class="md:hidden w-6 h-6 flex items-center justify-center">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-96 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Industrial%20construction%20site%20with%20heavy%20machinery%20excavator%20and%20equipment%20in%20modern%20facility%20with%20clean%20professional%20lighting%20and%20industrial%20atmosphere&width=1200&height=400&seq=hero001&orientation=landscape')">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+            <div class="text-white max-w-lg">
+                <h1 class="text-4xl font-bold mb-4">WE DESIGN SOLUTIONS</h1>
+                <p class="text-xl mb-6">Engineering excellence for industrial applications with innovative technology and proven expertise</p>
+                <button class="bg-primary text-white px-8 py-3 !rounded-button font-semibold hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-secondary text-white p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold mb-2">2854+</div>
+                    <div class="text-sm opacity-90">Projects Completed</div>
+                </div>
+                <div class="bg-primary text-white p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold mb-2">2M</div>
+                    <div class="text-sm opacity-90">Hours of Operation</div>
+                </div>
+                <div class="bg-green-600 text-white p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold mb-2">78k</div>
+                    <div class="text-sm opacity-90">Satisfied Clients</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-secondary">What We Do?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Heavy%20duty%20industrial%20excavator%20machinery%20in%20construction%20site%20with%20professional%20lighting%20and%20clean%20background&width=400&height=250&seq=service001&orientation=landscape" alt="Construction Equipment" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Construction Equipment</h3>
+                        <p class="text-gray-600 mb-4">Advanced machinery solutions for construction and excavation projects</p>
+                        <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Industrial%20rental%20equipment%20and%20machinery%20in%20warehouse%20facility%20with%20professional%20lighting%20and%20organized%20layout&width=400&height=250&seq=service002&orientation=landscape" alt="Equipment Rental" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Equipment Rental</h3>
+                        <p class="text-gray-600 mb-4">Flexible rental solutions for short and long-term industrial needs</p>
+                        <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20maintenance%20service%20technician%20working%20on%20industrial%20equipment%20with%20tools%20and%20clean%20workshop%20environment&width=400&height=250&seq=service003&orientation=landscape" alt="Maintenance Services" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3 text-secondary">Maintenance Services</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive maintenance and repair services for optimal performance</p>
+                        <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tax Benefits Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-secondary">TAX BENEFITS & AUTHORIZATIONS</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Take advantage of government incentives and tax benefits available for industrial equipment purchases and leasing. Our expert team helps you navigate the authorization process and maximize your savings through various fiscal advantages and regulatory compliance programs.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-gray-700">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-green-600"></i>
+                            </div>
+                            Equipment depreciation benefits
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-green-600"></i>
+                            </div>
+                            Investment tax credits
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-check-line text-green-600"></i>
+                            </div>
+                            Regulatory compliance assistance
+                        </li>
+                    </ul>
+                    <button class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                        Learn More
+                    </button>
+                </div>
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20business%20consultation%20meeting%20with%20industrial%20equipment%20documents%20and%20financial%20planning%20materials%20on%20modern%20office%20desk&width=600&height=400&seq=tax001&orientation=landscape" alt="Tax Benefits" class="w-full rounded-lg shadow-lg object-cover object-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TC Connect Section -->
+    <section class="py-16 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h2 class="text-4xl font-bold mb-6">TC CONNECT</h2>
+                    <p class="text-xl mb-6 opacity-90">
+                        Revolutionary digital platform connecting your equipment fleet with real-time monitoring, predictive maintenance, and performance analytics. Stay connected to your operations from anywhere in the world.
+                    </p>
+                    <ul class="space-y-3 mb-8 opacity-90">
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-smartphone-line"></i>
+                            </div>
+                            Mobile app integration
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-bar-chart-line"></i>
+                            </div>
+                            Real-time analytics
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-shield-check-line"></i>
+                            </div>
+                            Predictive maintenance
+                        </li>
+                    </ul>
+                    <button class="bg-white text-primary px-8 py-3 !rounded-button font-semibold hover:bg-gray-100 transition-colors whitespace-nowrap">
+                        Get Started
+                    </button>
+                </div>
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=Modern%20smartphone%20and%20tablet%20displaying%20industrial%20equipment%20monitoring%20dashboard%20with%20clean%20interface%20and%20professional%20technology%20design&width=600&height=400&seq=connect001&orientation=landscape" alt="TC Connect" class="w-full rounded-lg shadow-lg object-cover object-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20rental%20information%20center%20with%20industrial%20equipment%20displays%20and%20modern%20showroom%20environment%20with%20clean%20lighting&width=600&height=300&seq=case001&orientation=landscape" alt="Rental Information" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary">RENTAL INFORMATION</h3>
+                        <p class="text-gray-600 mb-4">
+                            Comprehensive rental information system providing real-time availability, pricing, and equipment specifications. Our digital platform streamlines the rental process with instant quotes and booking capabilities.
+                        </p>
+                        <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                            Explore System
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Global%20dealer%20network%20map%20with%20connection%20points%20and%20modern%20business%20office%20environment%20showing%20international%20partnerships&width=600&height=300&seq=case002&orientation=landscape" alt="Dealer Network" class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary">DEALER NETWORK</h3>
+                        <p class="text-gray-600 mb-4">
+                            Extensive global dealer network providing local support and services worldwide. Our certified partners ensure consistent quality and reliable service across all markets and regions.
+                        </p>
+                        <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                            Find Dealers
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-secondary">OUR CLIENTS</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center">
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                    <div class="w-8 h-8 flex items-center justify-center mr-2">
+                        <i class="ri-hammer-fill text-2xl text-orange-600"></i>
+                    </div>
+                    <span class="font-bold text-gray-700">JCB</span>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                    <div class="w-8 h-8 flex items-center justify-center mr-2">
+                        <i class="ri-tools-fill text-2xl text-blue-600"></i>
+                    </div>
+                    <span class="font-bold text-gray-700">MARINI</span>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                    <div class="w-8 h-8 flex items-center justify-center mr-2">
+                        <i class="ri-building-fill text-2xl text-gray-600"></i>
+                    </div>
+                    <span class="font-bold text-gray-700">ATLAS</span>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                    <div class="w-8 h-8 flex items-center justify-center mr-2">
+                        <i class="ri-truck-fill text-2xl text-green-600"></i>
+                    </div>
+                    <span class="font-bold text-gray-700">VOLVO</span>
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                    <div class="w-8 h-8 flex items-center justify-center mr-2">
+                        <i class="ri-settings-fill text-2xl text-yellow-600"></i>
+                    </div>
+                    <span class="font-bold text-gray-700">CAT</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="font-['Pacifico'] text-2xl mb-4">logo</div>
+                    <p class="text-gray-300 mb-4">Leading provider of industrial solutions and equipment services worldwide.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-facebook-fill text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-twitter-fill text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-linkedin-fill text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-instagram-fill text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-primary transition-colors">Equipment Rental</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Construction Solutions</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Maintenance Services</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Technical Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">News</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Investors</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            +1 (555) 123-4567
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            info@company.com
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            123 Industrial Ave, City
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Industrial Solutions Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu">
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('button.md\\:hidden');
+            const nav = document.querySelector('nav.hidden');
+            
+            if (menuButton && nav) {
+                menuButton.addEventListener('click', function() {
+                    nav.classList.toggle('hidden');
+                    nav.classList.toggle('block');
+                });
+            }
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'TskosK9B88fkp6LPiyvPwg';
+    window.host = 
+</script>
+</body>
+</html>
